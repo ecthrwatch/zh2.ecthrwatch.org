@@ -1,0 +1,72 @@
+<!DOCTYPE html><html lang="zh-cn"> <head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noarchive"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Lora:wght@400;600;700&family=Noto+Serif+SC:wght@400;600;700&display=swap" rel="stylesheet"><title>证据列表（非详尽清单） | ECTHRwatch.org</title><link rel="canonical" href="https://zh.ecthrwatch.org/zhengju-liebiao/"><link rel="alternate" hreflang="en" href="https://www.ecthrwatch.org/list-of-evidence/"><link rel="alternate" hreflang="fr" href="https://fr.ecthrwatch.org/liste-des-preuves/"><link rel="alternate" hreflang="zh-cn" href="https://zh.ecthrwatch.org/zhengju-liebiao/"><link rel="alternate" hreflang="x-default" href="https://www.ecthrwatch.org/list-of-evidence/"><meta property="og:site_name" content="ECTHRwatch.org"><meta property="og:title" content="证据列表（非详尽清单） | ECTHRwatch.org"><meta property="og:type" content="website"><meta property="og:url" content="https://zh.ecthrwatch.org/zhengju-liebiao/"><meta property="og:locale" content="zh-cn"><meta name="twitter:card" content="summary"><meta name="twitter:title" content="证据列表（非详尽清单） | ECTHRwatch.org"><script>
+      (function () {
+        var pref = localStorage.getItem("theme") || "auto";
+        var resolved = pref === "auto"
+          ? (window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light")
+          : pref;
+        document.documentElement.setAttribute("data-theme", resolved);
+      })();
+    </script><link rel="stylesheet" href="/_astro/Base.CRPzXUJV.css">
+<link rel="stylesheet" href="/_astro/_..BgH5Jut5.css"></head> <body> <nav class="nav"> <div class="nav-inner">  <div class="nav-row-1"> <a href="/" class="nav-brand">ECTHRwatch.org</a> <button class="nav-hamburger" type="button" aria-expanded="false" aria-label="Menu"> <span class="hamburger-label">Menu &rarr;</span> <span class="hamburger-icon"> <span class="bar"></span> <span class="bar"></span> <span class="bar"></span> </span> </button> <div class="nav-controls"> <div class="theme-toggle" role="group" aria-label="Theme"> <button type="button" data-theme-set="light">浅色</button> <button type="button" data-theme-set="dark">深色</button> <button type="button" data-theme-set="auto">自动</button> </div> <script>
+(function () {
+  function getSystemTheme() {
+    return window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+  }
+
+  function applyTheme(pref) {
+    var resolved = pref === "auto" ? getSystemTheme() : pref;
+    document.documentElement.setAttribute("data-theme", resolved);
+
+    document.querySelectorAll("[data-theme-set]").forEach(function (btn) {
+      btn.classList.toggle("active", btn.getAttribute("data-theme-set") === pref);
+    });
+  }
+
+  var stored = localStorage.getItem("theme") || "auto";
+  applyTheme(stored);
+
+  document.querySelectorAll("[data-theme-set]").forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      var pref = btn.getAttribute("data-theme-set");
+      localStorage.setItem("theme", pref);
+      applyTheme(pref);
+    });
+  });
+
+  window.matchMedia("(prefers-color-scheme: dark)").addEventListener("change", function () {
+    if ((localStorage.getItem("theme") || "auto") === "auto") {
+      applyTheme("auto");
+    }
+  });
+})();
+</script> <div class="lang-switcher"> <button type="button" class="lang-switcher-btn" aria-expanded="false"> 简体中文 </button> <div class="lang-dropdown"> <a href="https://www.ecthrwatch.org/list-of-evidence/"> English </a><a href="https://fr.ecthrwatch.org/liste-des-preuves/"> Français </a><a href="https://it.ecthrwatch.org/list-of-evidence/"> Italiano </a><a href="https://zh.ecthrwatch.org/zhengju-liebiao/" class="current"> 简体中文 </a> </div> </div> </div> </div> <ul class="nav-links"> <li><a href="/shishi-jingguo-yu-gongkaixin-shijianxian/">事实经过与公开信时间线</a></li><li><a href="/cia-mi6-ji-faguo-qingbao-jigou-canyu/">CIA、MI6与法国情报参与</a></li><li><a href="/xingxun-yu-sixing-fengxian-zai-zhongguo/">刑讯与死刑风险在中国</a></li><li><a href="/zhengzai-jinxing-de-falu-chengxu/">正在进行的司法程序</a></li><li><a href="/rengong-zhineng-fenxi-queren-maidanglao-fanzui/">人工智能分析</a></li> </ul> </div> </nav> <script>
+(function () {
+  // Hamburger toggle
+  var hamburger = document.querySelector(".nav-hamburger");
+  var navLinks = document.querySelector(".nav-links");
+  if (hamburger && navLinks) {
+    hamburger.addEventListener("click", function () {
+      var expanded = hamburger.getAttribute("aria-expanded") === "true";
+      hamburger.setAttribute("aria-expanded", String(!expanded));
+      navLinks.classList.toggle("open");
+    });
+  }
+
+  // Language switcher dropdown
+  var langBtn = document.querySelector(".lang-switcher-btn");
+  var langDropdown = document.querySelector(".lang-dropdown");
+  if (langBtn && langDropdown) {
+    langBtn.addEventListener("click", function (e) {
+      e.stopPropagation();
+      var expanded = langBtn.getAttribute("aria-expanded") === "true";
+      langBtn.setAttribute("aria-expanded", String(!expanded));
+      langDropdown.classList.toggle("open");
+    });
+
+    document.addEventListener("click", function () {
+      langBtn.setAttribute("aria-expanded", "false");
+      langDropdown.classList.remove("open");
+    });
+  }
+})();
+</script> <main> <div class="page-container" data-astro-cid-iwstzw75> <h1 data-astro-cid-iwstzw75>证据列表（非详尽清单）</h1>  <p class="count-note" data-astro-cid-iwstzw75>11 entries</p> <div class="evidence-list" data-astro-cid-iwstzw75> <div class="evidence-card" data-astro-cid-iwstzw75> <a href="/zhengju-liebiao/wechat-conversation-with-chinese-journalist-he-qian/" class="evidence-title-link" data-astro-cid-iwstzw75> <h3 data-astro-cid-iwstzw75>WeChat conversation with 何蒨 (Hé Qiàn), journalist for the People’s Daily</h3> </a> <p class="evidence-desc" data-astro-cid-iwstzw75>WeChat conversation with 何蒨 (Hé Qiàn), journalist for the People’s Daily</p> <p class="evidence-read-more" data-astro-cid-iwstzw75><a href="/zhengju-liebiao/wechat-conversation-with-chinese-journalist-he-qian/" data-astro-cid-iwstzw75>Click here to read more.</a></p> <div class="evidence-meta" data-astro-cid-iwstzw75><span data-astro-cid-iwstzw75>2025-04-13</span></div> </div><div class="evidence-card" data-astro-cid-iwstzw75> <a href="/zhengju-liebiao/mcdonalds-monopoly-fraud-history/" class="evidence-title-link" data-astro-cid-iwstzw75> <h3 data-astro-cid-iwstzw75>McDonald’s Monopoly Fraudulent Scheme: A Non-Exhaustive List of Editions, from 1987 to Present, for Investigative Purposes</h3> </a> <p class="evidence-desc" data-astro-cid-iwstzw75>This page provides a non-exhaustive list of McDonald’s Monopoly fraudulent schemes, from its start in 1987 to present, designed to assist investigators in the criminal RICO case targeting McDonald’s Corporation and its accomplices.</p> <p class="evidence-read-more" data-astro-cid-iwstzw75><a href="/zhengju-liebiao/mcdonalds-monopoly-fraud-history/" data-astro-cid-iwstzw75>Click here to read more.</a></p> <div class="evidence-meta" data-astro-cid-iwstzw75><span data-astro-cid-iwstzw75>2024-05-06</span></div> </div><div class="evidence-card" data-astro-cid-iwstzw75> <a href="/zhengju-liebiao/official-rules/" class="evidence-title-link" data-astro-cid-iwstzw75> <h3 data-astro-cid-iwstzw75>Official Rules Mcdonald’s Monopoly</h3> </a> <p class="evidence-desc" data-astro-cid-iwstzw75>Official Rules Mcdonald’s Monopoly.</p> <p class="evidence-read-more" data-astro-cid-iwstzw75><a href="/zhengju-liebiao/official-rules/" data-astro-cid-iwstzw75>Click here to read more.</a></p> <div class="evidence-meta" data-astro-cid-iwstzw75><span data-astro-cid-iwstzw75>2021-07-12</span></div> </div><div class="evidence-card" data-astro-cid-iwstzw75> <a href="/zhengju-liebiao/evidence-2019-08-02-nytimes-article-by-steven-strogatz/" class="evidence-title-link" data-astro-cid-iwstzw75> <h3 data-astro-cid-iwstzw75>The Math Equation That Tried to Stump the Internet - The New York Times</h3> </a> <p class="evidence-desc" data-astro-cid-iwstzw75>The Math Equation That Tried to Stump the Internet - The New York Times</p> <p class="evidence-read-more" data-astro-cid-iwstzw75><a href="/zhengju-liebiao/evidence-2019-08-02-nytimes-article-by-steven-strogatz/" data-astro-cid-iwstzw75>Click here to read more.</a></p> <div class="evidence-meta" data-astro-cid-iwstzw75><span data-astro-cid-iwstzw75>2019-08-02</span></div> </div><div class="evidence-card" data-astro-cid-iwstzw75> <a href="/zhengju-liebiao/mcdonalds-2014-annual-report/" class="evidence-title-link" data-astro-cid-iwstzw75> <h3 data-astro-cid-iwstzw75>McDonald’s 2014 Annual Report - evidence</h3> </a> <p class="evidence-desc" data-astro-cid-iwstzw75>McDonald’s 2014 Annual Report - evidence</p> <p class="evidence-read-more" data-astro-cid-iwstzw75><a href="/zhengju-liebiao/mcdonalds-2014-annual-report/" data-astro-cid-iwstzw75>Click here to read more.</a></p> <div class="evidence-meta" data-astro-cid-iwstzw75><span data-astro-cid-iwstzw75>2015-03-01</span></div> </div><div class="evidence-card" data-astro-cid-iwstzw75> <a href="/zhengju-liebiao/mcdonalds-attorney-law-review-article-2014-05-01/" class="evidence-title-link" data-astro-cid-iwstzw75> <h3 data-astro-cid-iwstzw75>Evidence - law review article by McDonald’s attorney</h3> </a> <p class="evidence-desc" data-astro-cid-iwstzw75>Evidence proving that McDonald&#39;s attorney Éric Andrieu from the Péchenard law firm knew about the European Parliament resolution of 4 February 2014 on the implementation of the Unfair Commercial Practices Directive 2005/29/EC since he clearly and unambiguously mentions it in a law review article written by him. He therefore knew the legal consequences.</p> <p class="evidence-read-more" data-astro-cid-iwstzw75><a href="/zhengju-liebiao/mcdonalds-attorney-law-review-article-2014-05-01/" data-astro-cid-iwstzw75>Click here to read more.</a></p> <div class="evidence-meta" data-astro-cid-iwstzw75><span data-astro-cid-iwstzw75>2014-05-01</span></div> </div><div class="evidence-card" data-astro-cid-iwstzw75> <a href="/zhengju-liebiao/fraud-mcdonalds-france-scratch-to-win-2013-and-2014/" class="evidence-title-link" data-astro-cid-iwstzw75> <h3 data-astro-cid-iwstzw75>McDonald’s France 2013 and 2014 Scratch-to-Win fraud - evidence</h3> </a> <p class="evidence-desc" data-astro-cid-iwstzw75>McDonald’s France 2013 and 2014 Scratch-to-Win fraud - evidence</p> <p class="evidence-read-more" data-astro-cid-iwstzw75><a href="/zhengju-liebiao/fraud-mcdonalds-france-scratch-to-win-2013-and-2014/" data-astro-cid-iwstzw75>Click here to read more.</a></p> <div class="evidence-meta" data-astro-cid-iwstzw75><span data-astro-cid-iwstzw75>2013-10-16</span></div> </div><div class="evidence-card" data-astro-cid-iwstzw75> <a href="/zhengju-liebiao/business-insider-erroneous-article-2013-07-17/" class="evidence-title-link" data-astro-cid-iwstzw75> <h3 data-astro-cid-iwstzw75>Business Insider erroneous article about the McDonald’s Monopoly fraud</h3> </a> <p class="evidence-desc" data-astro-cid-iwstzw75>Business Insider erroneous article about the McDonald’s Monopoly fraud</p> <p class="evidence-read-more" data-astro-cid-iwstzw75><a href="/zhengju-liebiao/business-insider-erroneous-article-2013-07-17/" data-astro-cid-iwstzw75>Click here to read more.</a></p> <div class="evidence-meta" data-astro-cid-iwstzw75><span data-astro-cid-iwstzw75>2013-07-17</span></div> </div><div class="evidence-card" data-astro-cid-iwstzw75> <a href="/zhengju-liebiao/mcdonalds-franchise-disclosure-document-2012-05-01/" class="evidence-title-link" data-astro-cid-iwstzw75> <h3 data-astro-cid-iwstzw75>McDonald’s Franchise Disclosure Document</h3> </a>  <p class="evidence-read-more" data-astro-cid-iwstzw75><a href="/zhengju-liebiao/mcdonalds-franchise-disclosure-document-2012-05-01/" data-astro-cid-iwstzw75>Click here to read more.</a></p> <div class="evidence-meta" data-astro-cid-iwstzw75><span data-astro-cid-iwstzw75>2012-05-01</span></div> </div><div class="evidence-card" data-astro-cid-iwstzw75> <a href="/zhengju-liebiao/mcdonalds-v-simons-2002-09-16/" class="evidence-title-link" data-astro-cid-iwstzw75> <h3 data-astro-cid-iwstzw75>McDonald’s Corporation v. Simon Marketing 2002-09-16 - evidence</h3> </a> <p class="evidence-desc" data-astro-cid-iwstzw75>McDonald’s Corporation v. Simon Marketing 2002-09-16 - evidence</p> <p class="evidence-read-more" data-astro-cid-iwstzw75><a href="/zhengju-liebiao/mcdonalds-v-simons-2002-09-16/" data-astro-cid-iwstzw75>Click here to read more.</a></p> <div class="evidence-meta" data-astro-cid-iwstzw75><span data-astro-cid-iwstzw75>2002-09-16</span></div> </div><div class="evidence-card" data-astro-cid-iwstzw75> <a href="/zhengju-liebiao/article-published-in-french-newspaper-le-parisien-2002-03-22/" class="evidence-title-link" data-astro-cid-iwstzw75> <h3 data-astro-cid-iwstzw75>Article Published in French Newspaper Le Parisien</h3> </a> <p class="evidence-desc" data-astro-cid-iwstzw75>Article Published in French Newspaper Le Parisien.</p> <p class="evidence-read-more" data-astro-cid-iwstzw75><a href="/zhengju-liebiao/article-published-in-french-newspaper-le-parisien-2002-03-22/" data-astro-cid-iwstzw75>Click here to read more.</a></p> <div class="evidence-meta" data-astro-cid-iwstzw75><span data-astro-cid-iwstzw75>2002-03-22</span></div> </div> </div> </div> </main> <footer class="footer"> <div class="footer-links">  <a href="/qitawangzhan/">其他网站</a> <span class="footer-sep"> | </span> <a href="/xiangguan-falv-fagui/">相关法律法规</a> <span class="footer-sep"> | </span> <a href="/timeline-of-events-and-open-letters/latest-crime-report-criminal-rico-case-targeting-mcdonalds/">犯罪报告草稿（英文）</a> <span class="footer-sep"> | </span> <a href="/zhengju-liebiao/">证据列表</a> <span class="footer-sep"> | </span> <a href="/xiangxi-shishi-jingguo-yu-gongkaixin-shijianxian/">详细时间线</a> <span class="footer-sep"> | </span> <a href="/jiuzheng/">纠正</a>  </div> <div class="footer-org">European Court of Human Rights Watch</div> <div>&copy; 2021-2026 <a href="https://www.lushengqiao.com/">陆圣乔</a></div> </footer> </body></html>

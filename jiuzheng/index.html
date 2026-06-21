@@ -1,0 +1,99 @@
+<!DOCTYPE html><html lang="zh-cn"> <head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noarchive"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Lora:wght@400;600;700&family=Noto+Serif+SC:wght@400;600;700&display=swap" rel="stylesheet"><title>纠正 — 重大公开记录修改 | ECTHRwatch.org</title><link rel="canonical" href="https://zh.ecthrwatch.org/jiuzheng/"><link rel="alternate" hreflang="en" href="https://www.ecthrwatch.org/errata/"><link rel="alternate" hreflang="fr" href="https://fr.ecthrwatch.org/errata/"><link rel="alternate" hreflang="zh-cn" href="https://zh.ecthrwatch.org/jiuzheng/"><link rel="alternate" hreflang="x-default" href="https://www.ecthrwatch.org/errata/"><meta property="og:site_name" content="ECTHRwatch.org"><meta property="og:title" content="纠正 — 重大公开记录修改 | ECTHRwatch.org"><meta property="og:type" content="website"><meta property="og:url" content="https://zh.ecthrwatch.org/jiuzheng/"><meta property="og:locale" content="zh-cn"><meta name="twitter:card" content="summary"><meta name="twitter:title" content="纠正 — 重大公开记录修改 | ECTHRwatch.org"><script>
+      (function () {
+        var pref = localStorage.getItem("theme") || "auto";
+        var resolved = pref === "auto"
+          ? (window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light")
+          : pref;
+        document.documentElement.setAttribute("data-theme", resolved);
+      })();
+    </script><link rel="stylesheet" href="/_astro/Base.CRPzXUJV.css">
+<link rel="stylesheet" href="/_astro/_..BgH5Jut5.css"></head> <body> <nav class="nav"> <div class="nav-inner">  <div class="nav-row-1"> <a href="/" class="nav-brand">ECTHRwatch.org</a> <button class="nav-hamburger" type="button" aria-expanded="false" aria-label="Menu"> <span class="hamburger-label">Menu &rarr;</span> <span class="hamburger-icon"> <span class="bar"></span> <span class="bar"></span> <span class="bar"></span> </span> </button> <div class="nav-controls"> <div class="theme-toggle" role="group" aria-label="Theme"> <button type="button" data-theme-set="light">浅色</button> <button type="button" data-theme-set="dark">深色</button> <button type="button" data-theme-set="auto">自动</button> </div> <script>
+(function () {
+  function getSystemTheme() {
+    return window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+  }
+
+  function applyTheme(pref) {
+    var resolved = pref === "auto" ? getSystemTheme() : pref;
+    document.documentElement.setAttribute("data-theme", resolved);
+
+    document.querySelectorAll("[data-theme-set]").forEach(function (btn) {
+      btn.classList.toggle("active", btn.getAttribute("data-theme-set") === pref);
+    });
+  }
+
+  var stored = localStorage.getItem("theme") || "auto";
+  applyTheme(stored);
+
+  document.querySelectorAll("[data-theme-set]").forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      var pref = btn.getAttribute("data-theme-set");
+      localStorage.setItem("theme", pref);
+      applyTheme(pref);
+    });
+  });
+
+  window.matchMedia("(prefers-color-scheme: dark)").addEventListener("change", function () {
+    if ((localStorage.getItem("theme") || "auto") === "auto") {
+      applyTheme("auto");
+    }
+  });
+})();
+</script> <div class="lang-switcher"> <button type="button" class="lang-switcher-btn" aria-expanded="false"> 简体中文 </button> <div class="lang-dropdown"> <a href="https://www.ecthrwatch.org/errata/"> English </a><a href="https://fr.ecthrwatch.org/errata/"> Français </a><a href="https://it.ecthrwatch.org/errata-corrige/"> Italiano </a><a href="https://zh.ecthrwatch.org/jiuzheng/" class="current"> 简体中文 </a> </div> </div> </div> </div> <ul class="nav-links"> <li><a href="/shishi-jingguo-yu-gongkaixin-shijianxian/">事实经过与公开信时间线</a></li><li><a href="/cia-mi6-ji-faguo-qingbao-jigou-canyu/">CIA、MI6与法国情报参与</a></li><li><a href="/xingxun-yu-sixing-fengxian-zai-zhongguo/">刑讯与死刑风险在中国</a></li><li><a href="/zhengzai-jinxing-de-falu-chengxu/">正在进行的司法程序</a></li><li><a href="/rengong-zhineng-fenxi-queren-maidanglao-fanzui/">人工智能分析</a></li> </ul> </div> </nav> <script>
+(function () {
+  // Hamburger toggle
+  var hamburger = document.querySelector(".nav-hamburger");
+  var navLinks = document.querySelector(".nav-links");
+  if (hamburger && navLinks) {
+    hamburger.addEventListener("click", function () {
+      var expanded = hamburger.getAttribute("aria-expanded") === "true";
+      hamburger.setAttribute("aria-expanded", String(!expanded));
+      navLinks.classList.toggle("open");
+    });
+  }
+
+  // Language switcher dropdown
+  var langBtn = document.querySelector(".lang-switcher-btn");
+  var langDropdown = document.querySelector(".lang-dropdown");
+  if (langBtn && langDropdown) {
+    langBtn.addEventListener("click", function (e) {
+      e.stopPropagation();
+      var expanded = langBtn.getAttribute("aria-expanded") === "true";
+      langBtn.setAttribute("aria-expanded", String(!expanded));
+      langDropdown.classList.toggle("open");
+    });
+
+    document.addEventListener("click", function () {
+      langBtn.setAttribute("aria-expanded", "false");
+      langDropdown.classList.remove("open");
+    });
+  }
+})();
+</script> <main> <div class="page-container" data-astro-cid-iwstzw75> <h1 data-astro-cid-iwstzw75>纠正 — 重大公开记录修改</h1> <div class="intro-content prose" data-astro-cid-iwstzw75><h2>编辑透明度记录</h2>
+<!--
+  编辑透明度记录 (biānjí tòumíngdù jìlù) — Editorial Transparency Record
+--><p>（中文翻译即将完成。同时请参阅<a href="https://www.ecthrwatch.org/errata/">英文版</a>
+查看完整记录。）</p>
+<!--
+  中文翻译即将完成。同时请参阅英文版查看完整记录。
+  (Zhōngwén fānyì jíjiāng wánchéng. Tóngshí qǐng cānyuè Yīngwén bǎn
+   chákàn wánzhěng jìlù.)
+  — Chinese translation forthcoming. In the meantime, please see the
+    English version for the full record.
+--><p>每种语言部署的静态 HTML 都存储在一个公共的 GitHub 仓库中，
+任何人都可以浏览每次提交的完整字节级历史：</p>
+<!--
+  每种语言部署的静态 HTML 都存储在一个公共的 GitHub 仓库中，
+  任何人都可以浏览每次提交的完整字节级历史
+  (Měi zhǒng yǔyán bùshǔ de jìngtài HTML dōu cúnchǔ zài yīgè gōnggòng
+   de GitHub cāngkù zhōng, rènhé rén dōu kěyǐ liúlǎn měi cì tíjiāo
+   de wánzhěng zìjié jí lìshǐ.)
+  — The deployed static HTML for each language is stored in a public
+    GitHub repository; anyone can browse the full byte-level history
+    of every commit.
+--><ul>
+<li>英文 (English): <a href="https://github.com/ecthrwatch/www.ecthrwatch.org">https://github.com/ecthrwatch/www.ecthrwatch.org</a></li>
+<li>法文 (French / 法语 fǎyǔ): <a href="https://github.com/ecthrwatch/fr.ecthrwatch.org">https://github.com/ecthrwatch/fr.ecthrwatch.org</a></li>
+<li>中文 (Chinese / 中文 zhōngwén): <a href="https://github.com/ecthrwatch/zh.ecthrwatch.org">https://github.com/ecthrwatch/zh.ecthrwatch.org</a></li>
+</ul>
+</div>  <ul class="errata-list" data-astro-cid-iwstzw75> <li class="errata-list-item" data-astro-cid-iwstzw75> <span class="errata-list-date" data-astro-cid-iwstzw75>2026-05-18</span> <span class="errata-list-sep" data-astro-cid-iwstzw75> — </span> <a href="/jiuzheng/2026-05-18-2214-0800-private-email-username-removal/" class="errata-list-link" data-astro-cid-iwstzw75>私人电子邮件用户名已从 URL 历史中移除</a> <p class="errata-list-summary" data-astro-cid-iwstzw75>后端数据迁移曾短暂地将一个个人电子邮件地址的本地部分嵌入到 `/people/` 和 `/parties/` 的 URL slug 中。源代码中的 slug 已重命名；部署仓库的 git 历史已重写，以从每次提交中移除该字符串。</p> </li> </ul> </div> </main> <footer class="footer"> <div class="footer-links">  <a href="/qitawangzhan/">其他网站</a> <span class="footer-sep"> | </span> <a href="/xiangguan-falv-fagui/">相关法律法规</a> <span class="footer-sep"> | </span> <a href="/timeline-of-events-and-open-letters/latest-crime-report-criminal-rico-case-targeting-mcdonalds/">犯罪报告草稿（英文）</a> <span class="footer-sep"> | </span> <a href="/zhengju-liebiao/">证据列表</a> <span class="footer-sep"> | </span> <a href="/xiangxi-shishi-jingguo-yu-gongkaixin-shijianxian/">详细时间线</a> <span class="footer-sep"> | </span> <a href="/jiuzheng/">纠正</a>  </div> <div class="footer-org">European Court of Human Rights Watch</div> <div>&copy; 2021-2026 <a href="https://www.lushengqiao.com/">陆圣乔</a></div> </footer> </body></html>

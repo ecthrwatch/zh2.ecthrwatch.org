@@ -1,0 +1,90 @@
+<!DOCTYPE html><html lang="zh-cn"> <head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noarchive"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Lora:wght@400;600;700&family=Noto+Serif+SC:wght@400;600;700&display=swap" rel="stylesheet"><title>刑讯与死刑风险在中国 | ECTHRwatch.org</title><link rel="canonical" href="https://zh.ecthrwatch.org/xingxun-yu-sixing-fengxian-zai-zhongguo/"><link rel="alternate" hreflang="en" href="https://www.ecthrwatch.org/torture-and-death-penalty-risks-in-china/"><link rel="alternate" hreflang="fr" href="https://fr.ecthrwatch.org/risques-de-torture-et-de-peine-de-mort-en-chine/"><link rel="alternate" hreflang="zh-cn" href="https://zh.ecthrwatch.org/xingxun-yu-sixing-fengxian-zai-zhongguo/"><link rel="alternate" hreflang="x-default" href="https://www.ecthrwatch.org/torture-and-death-penalty-risks-in-china/"><meta property="og:site_name" content="ECTHRwatch.org"><meta property="og:title" content="刑讯与死刑风险在中国 | ECTHRwatch.org"><meta property="og:type" content="website"><meta property="og:url" content="https://zh.ecthrwatch.org/xingxun-yu-sixing-fengxian-zai-zhongguo/"><meta property="og:locale" content="zh-cn"><meta name="twitter:card" content="summary"><meta name="twitter:title" content="刑讯与死刑风险在中国 | ECTHRwatch.org"><script>
+      (function () {
+        var pref = localStorage.getItem("theme") || "auto";
+        var resolved = pref === "auto"
+          ? (window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light")
+          : pref;
+        document.documentElement.setAttribute("data-theme", resolved);
+      })();
+    </script><link rel="stylesheet" href="/_astro/Base.CRPzXUJV.css">
+<link rel="stylesheet" href="/_astro/_..BgH5Jut5.css"></head> <body> <nav class="nav"> <div class="nav-inner">  <div class="nav-row-1"> <a href="/" class="nav-brand">ECTHRwatch.org</a> <button class="nav-hamburger" type="button" aria-expanded="false" aria-label="Menu"> <span class="hamburger-label">Menu &rarr;</span> <span class="hamburger-icon"> <span class="bar"></span> <span class="bar"></span> <span class="bar"></span> </span> </button> <div class="nav-controls"> <div class="theme-toggle" role="group" aria-label="Theme"> <button type="button" data-theme-set="light">浅色</button> <button type="button" data-theme-set="dark">深色</button> <button type="button" data-theme-set="auto">自动</button> </div> <script>
+(function () {
+  function getSystemTheme() {
+    return window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+  }
+
+  function applyTheme(pref) {
+    var resolved = pref === "auto" ? getSystemTheme() : pref;
+    document.documentElement.setAttribute("data-theme", resolved);
+
+    document.querySelectorAll("[data-theme-set]").forEach(function (btn) {
+      btn.classList.toggle("active", btn.getAttribute("data-theme-set") === pref);
+    });
+  }
+
+  var stored = localStorage.getItem("theme") || "auto";
+  applyTheme(stored);
+
+  document.querySelectorAll("[data-theme-set]").forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      var pref = btn.getAttribute("data-theme-set");
+      localStorage.setItem("theme", pref);
+      applyTheme(pref);
+    });
+  });
+
+  window.matchMedia("(prefers-color-scheme: dark)").addEventListener("change", function () {
+    if ((localStorage.getItem("theme") || "auto") === "auto") {
+      applyTheme("auto");
+    }
+  });
+})();
+</script> <div class="lang-switcher"> <button type="button" class="lang-switcher-btn" aria-expanded="false"> 简体中文 </button> <div class="lang-dropdown"> <a href="https://www.ecthrwatch.org/torture-and-death-penalty-risks-in-china/"> English </a><a href="https://fr.ecthrwatch.org/risques-de-torture-et-de-peine-de-mort-en-chine/"> Français </a><a href="https://it.ecthrwatch.org/rischi-di-tortura-e-pena-di-morte-in-cina/"> Italiano </a><a href="https://zh.ecthrwatch.org/xingxun-yu-sixing-fengxian-zai-zhongguo/" class="current"> 简体中文 </a> </div> </div> </div> </div> <ul class="nav-links"> <li><a href="/shishi-jingguo-yu-gongkaixin-shijianxian/">事实经过与公开信时间线</a></li><li><a href="/cia-mi6-ji-faguo-qingbao-jigou-canyu/">CIA、MI6与法国情报参与</a></li><li><a href="/xingxun-yu-sixing-fengxian-zai-zhongguo/">刑讯与死刑风险在中国</a></li><li><a href="/zhengzai-jinxing-de-falu-chengxu/">正在进行的司法程序</a></li><li><a href="/rengong-zhineng-fenxi-queren-maidanglao-fanzui/">人工智能分析</a></li> </ul> </div> </nav> <script>
+(function () {
+  // Hamburger toggle
+  var hamburger = document.querySelector(".nav-hamburger");
+  var navLinks = document.querySelector(".nav-links");
+  if (hamburger && navLinks) {
+    hamburger.addEventListener("click", function () {
+      var expanded = hamburger.getAttribute("aria-expanded") === "true";
+      hamburger.setAttribute("aria-expanded", String(!expanded));
+      navLinks.classList.toggle("open");
+    });
+  }
+
+  // Language switcher dropdown
+  var langBtn = document.querySelector(".lang-switcher-btn");
+  var langDropdown = document.querySelector(".lang-dropdown");
+  if (langBtn && langDropdown) {
+    langBtn.addEventListener("click", function (e) {
+      e.stopPropagation();
+      var expanded = langBtn.getAttribute("aria-expanded") === "true";
+      langBtn.setAttribute("aria-expanded", String(!expanded));
+      langDropdown.classList.toggle("open");
+    });
+
+    document.addEventListener("click", function () {
+      langBtn.setAttribute("aria-expanded", "false");
+      langDropdown.classList.remove("open");
+    });
+  }
+})();
+</script> <main> <div class="page-container" data-astro-cid-iwstzw75> <h1 data-astro-cid-iwstzw75>刑讯与死刑风险在中国</h1> <div class="content prose" data-astro-cid-iwstzw75><h3>中国检察院管理机构最高检本周在一份公告中承认，中国司法系统存在酷刑和非法拘留的案件，并承诺打击这些行为。</h3>
+<p>我在<strong>法国国际广播电台（RFI）<strong>上阅读了以下这篇文章。RFI 是一家由</strong>法国欧洲与外交部</strong>资助的法国国有媒体机构。</p>
+<p>原始文章（中文）：<br>
+<a href="https://www.rfi.fr/cn/%E4%B8%AD%E5%9B%BD/20250626-%E4%B8%AD%E5%9B%BD%E6%88%90%E7%AB%8B%E6%9C%80%E9%AB%98%E6%A3%80%E6%A3%80%E5%AF%9F%E4%BE%A6%E6%9F%A5%E5%8E%85-%E6%89%BF%E8%AE%A4%E5%8F%B8%E6%B3%95%E7%B3%BB%E7%BB%9F%E5%AD%98%E5%9C%A8%E9%85%B7%E5%88%91%E5%92%8C%E9%9D%9E%E6%B3%95%E6%8B%98%E7%A6%81">https://www.rfi.fr/cn/中国/20250626-中国成立最高检检察侦查厅-承认司法系统存在酷刑和非法拘禁</a></p>
+<p>发表于：2025年6月26日 – 17:04（中国标准时间，GMT+8）<br>
+更新于：2025年6月26日 – 21:37（中国标准时间，GMT+8）</p>
+<p>据中国最高检网站6月24号公告称，最高检检察侦查厅正式挂牌成立。该机构负责办理法律规定可以由最高检立案侦查的司法工作人员利用职权实施的非法拘禁、刑讯逼供、非法搜查等侵犯公民权利、损害司法公正犯罪，以及需要由最高检直接受理的公安机关管辖的国家机关工作人员利用职权实施的重大犯罪案件的侦查，并指导地方各级检察院开展相关工作。公告称，该机构的成立“体现了党中央对维护司法公正的高度重视，对严惩司法腐败的鲜明态度，体现了最高检自觉服从服务于党和国家法治建设大局的履职担当，标志着检察侦查专业化发展迈上新台阶”。</p>
+<p>最高人民检察院是中国国检察院的领导机构，负责司法监督，该院定期谴责滥用职权的行为，而中国国家主席习近平则承诺要减少腐败，提高司法系统的透明度。</p>
+<p>法新社报道认为，该机构成立意味着，中国承认司法系统存在酷刑和非法拘禁的案件，并承诺打击这些行为。报道指出， 长期以来，中国司法系统不透明，因被告人失踪、针对异见人士以及刑讯逼供等问题而饱受批评。中国一再否认联合国和人权组织对其提出的酷刑和虐待指控，特别是针对政治异见人士和少数群体的指控。</p>
+<p>但尽管中国严格控制媒体，但最近几起涉及虐待嫌疑人的案件引发了公众的愤怒。</p>
+<p>法新社报道，2024年4月，北京一家手机游戏公司的高管邢燕军在被关押在内蒙古四个多月后，疑似自杀身亡。该男子被软禁在指定地点，根据该制度，嫌疑人可以在未经指控、无法会见律师、有时甚至无法与外界联系的情况下被长期关押。</p>
+<p>今年6月，数名官员被起诉，他们被控于2022年将一名嫌疑人折磨致死，包括使用电击和塑料管，当时嫌疑人在羁押期间被拘留。 2019年，数名警察因让一名嫌疑人挨饿、不让其睡觉以及限制其就医而被判入狱。最高人民检察院表示，该嫌疑人最终处于“植物人状态”。 中国法律规定，使用酷刑和暴力逼供可判处三年以下有期徒刑，如果酷刑导致其受伤或死亡，则刑罚将更加严厉。</p>
+<p>本台法语部报道指出，但这些公开的案件只是这个极不透明的司法体系的冰山一角。联合国一再谴责虐待和酷刑，这些行为主要针对政治反对派以及藏族和维吾尔族等少数民族。</p>
+<p>北京一直否认这些指控。 在中国监狱，电棍、睡眠剥夺和老虎凳（将囚犯的双脚和双臂绑在金属椅子上，使其处于痛苦的姿势）是常见的刑讯逼供或惩罚被拘留者的手段。敢于谴责这些做法（法律原则上禁止）的律师也经常被逮捕和遭受酷刑。</p>
+<p>此外，中国仍然是最大的酷刑设备出口国之一，这加剧了其他国家的镇压。</p>
+<p>为了更清晰地了解本案的事件发展顺序，欢迎点击以下链接查看详细时间线：<br>
+<a href="https://zh.ecthrwatch.org/shishi-jingguo-yu-gongkaixin-shijianxian/">ECTHRwatch.org：事实经过与公开信时间线</a><br>
+该时间线全面展示了关键节点和事态进展。</p>
+</div> </div> </main> <footer class="footer"> <div class="footer-links">  <a href="/qitawangzhan/">其他网站</a> <span class="footer-sep"> | </span> <a href="/xiangguan-falv-fagui/">相关法律法规</a> <span class="footer-sep"> | </span> <a href="/timeline-of-events-and-open-letters/latest-crime-report-criminal-rico-case-targeting-mcdonalds/">犯罪报告草稿（英文）</a> <span class="footer-sep"> | </span> <a href="/zhengju-liebiao/">证据列表</a> <span class="footer-sep"> | </span> <a href="/xiangxi-shishi-jingguo-yu-gongkaixin-shijianxian/">详细时间线</a> <span class="footer-sep"> | </span> <a href="/jiuzheng/">纠正</a>  </div> <div class="footer-org">European Court of Human Rights Watch</div> <div>&copy; 2021-2026 <a href="https://www.lushengqiao.com/">陆圣乔</a></div> </footer> </body></html>
